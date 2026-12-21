@@ -27,11 +27,11 @@ I'm a Computer Engineering student who builds real products. I've made websites 
 ### Gamanchis · Chief Technology Officer (Jan 2026 – present)
 🔗 https://gamanchis.com/
 
-- Replaced a Shopify setup with a **custom storefront in React + TypeScript** [ADD RESULT, e.g. "X% faster page loads"]
+- Replaced a Shopify setup with a **custom storefront in React + TypeScript** [ADD RESULT, e.g. "40% faster page loads"]
 - Designed a **serverless backend on Cloudflare Workers, D1 and KV** for products, orders and media uploads
 - Integrated **Cashfree** payments with server-side verification and webhook handling, and **Shiprocket** for shipment creation and tracking sync
 - Built a **custom admin dashboard** so the team manages products, orders, content and dispatch without touching code
-- Own **CI/CD, Cloudflare hosting, custom domain, SSL and SEO prerendering** [ADD RESULT, e.g. "handled X orders so far"]
+- Own **CI/CD, Cloudflare hosting, custom domain, SSL and SEO prerendering** [ADD RESULT, e.g. "handled 100 orders so far"]
 
 ---
 
@@ -65,11 +65,7 @@ I'm a Computer Engineering student who builds real products. I've made websites 
 - System design and backend fundamentals
 - Using AI tools to build faster and ship better
 
-## 🤝 Open to
 
-Internships and freelance web projects. If you have something interesting, reach out on [LinkedIn](https://www.linkedin.com/in/shivamkumar-294b03203) or by email.
-
----
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/shivamkumar15/shivamkumar15/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
