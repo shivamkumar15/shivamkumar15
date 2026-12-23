@@ -52,10 +52,10 @@ I'm a Computer Engineering student who builds real products. I've made websites 
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Gamanchis** | Custom e-commerce platform with payments, shipping and admin dashboard | React, TypeScript, Cloudflare Workers, D1 |
-| [**PublicPolicyHub**](https://github.com/shivamkumar15/PublicPolicyHub) | [ADD ONE-LINE DESCRIPTION] | JavaScript |
-| [**ChatApp**](https://github.com/shivamkumar15/ChatApp) | [ADD ONE-LINE DESCRIPTION] | JavaScript |
-| [**B-Iris**](https://github.com/shivamkumar15/B-Iris) | [ADD ONE-LINE DESCRIPTION] | Python |
+| [**Gamanchis **](https://gamanchis.com) | Custom e-commerce platform with payments, shipping and admin dashboard | React, TypeScript, Cloudflare Workers, D1 |
+| [**PublicPolicyHub**](https://github.com/shivamkumar15/PublicPolicyHub) |  | JavaScript |
+| [**ChatApp**](https://github.com/shivamkumar15/ChatApp) |  | JavaScript |
+| [**B-Iris**](https://github.com/shivamkumar15/B-Iris) |  | Python |
 
 ---
 
