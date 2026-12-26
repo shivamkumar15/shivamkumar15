@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Shivam Kumar 👋</h1>
+f<h1 align="center">Hi, I'm Shivam Kumar 👋</h1>
 
 <p align="center">
   <b>Full-stack developer · CTO at Gamanchis · B.Tech Computer Engineering @ NMIMS MPSTME</b><br/>
@@ -52,7 +52,7 @@ I'm a Computer Engineering student who builds real products. I've made websites 
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Gamanchis **](https://gamanchis.com) | Custom e-commerce platform with payments, shipping and admin dashboard | React, TypeScript, Cloudflare Workers, D1 |
+| [**Gamanchis**](https://gamanchis.com) | Custom e-commerce platform with payments, shipping and admin dashboard | React, TypeScript, Cloudflare Workers, D1 |
 | [**PublicPolicyHub**](https://github.com/shivamkumar15/PublicPolicyHub) |  | JavaScript |
 | [**ChatApp**](https://github.com/shivamkumar15/ChatApp) |  | JavaScript |
 | [**B-Iris**](https://github.com/shivamkumar15/B-Iris) |  | Python |
