@@ -61,7 +61,7 @@ I'm a Computer Engineering student who builds real products. I've made websites 
 
 ## 🌱 Currently focusing on
 
-- Data structures and algorithms
+- Artificial intelligence 
 - System design and backend fundamentals
 - Using AI tools to build faster and ship better
 
