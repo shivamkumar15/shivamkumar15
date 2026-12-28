@@ -1,4 +1,4 @@
-f<h1 align="center">Hi, I'm Shivam Kumar 👋</h1>
+<h1 align="center">Hi, I'm Shivam Kumar 👋</h1>
 
 <p align="center">
   <b>Full-stack developer · CTO at Gamanchis · B.Tech Computer Engineering @ NMIMS MPSTME</b><br/>
