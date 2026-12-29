@@ -27,11 +27,11 @@ I'm a Computer Engineering student who builds real products. I've made websites 
 ### Gamanchis · Chief Technology Officer (Jan 2026 – present)
 🔗 https://gamanchis.com/
 
-- Replaced a Shopify setup with a **custom storefront in React + TypeScript** [ADD RESULT, e.g. "40% faster page loads"]
+- Replaced a Shopify setup with a **custom storefront in React + TypeScript** 
 - Designed a **serverless backend on Cloudflare Workers, D1 and KV** for products, orders and media uploads
 - Integrated **Cashfree** payments with server-side verification and webhook handling, and **Shiprocket** for shipment creation and tracking sync
 - Built a **custom admin dashboard** so the team manages products, orders, content and dispatch without touching code
-- Own **CI/CD, Cloudflare hosting, custom domain, SSL and SEO prerendering** [ADD RESULT, e.g. "handled 100 orders so far"]
+- Own **CI/CD, Cloudflare hosting, custom domain, SSL and SEO prerendering**
 
 ---
 
